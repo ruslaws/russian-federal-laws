@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="5.501128mm" height="5.089922mm" viewBox="0 0 499 461.7">
-  <g transform="translate(22.8 -76.8)">
-  <text x="343" y="483" font-family="Times New Roman" font-size="222" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="343">м</tspan></text>
-  <text x="54" y="384" font-family="Times New Roman" font-size="384" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="54">Д</tspan></text>
+<svg xmlns="http://www.w3.org/2000/svg" width="5.093229mm" height="5.089922mm" viewBox="0 0 462 461.7">
+  <g transform="translate(24.8 -76.8)">
+  <text x="304" y="483" font-family="Times New Roman" font-size="222" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="304">г</tspan></text>
+  <text x="52" y="384" font-family="Times New Roman" font-size="384" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="52">Т</tspan></text>
   </g>
 </svg>
