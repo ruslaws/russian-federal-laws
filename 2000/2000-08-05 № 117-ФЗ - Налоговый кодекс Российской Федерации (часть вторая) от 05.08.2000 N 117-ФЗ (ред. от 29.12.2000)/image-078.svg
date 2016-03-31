@@ -1,15 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="45.197448mm" height="11.020998mm" viewBox="0 0 4099.8 999.7">
-  <g transform="translate(22.8 -60.8)">
-  <line x1="970" y1="512" x2="4077" y2="512" stroke="#000000" stroke-width="1"/>
-  <text x="3030" y="467" font-family="Times New Roman" font-size="222" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="3030">о</tspan></text>
-  <text x="343" y="707" font-family="Times New Roman" font-size="222" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="343">г</tspan></text>
-  <text x="2146" y="1005" font-family="Times New Roman" font-size="222" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="2146">о</tspan><tspan x="3915">о</tspan></text>
-  <text x="1870" y="368" font-family="Times New Roman" font-size="384" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="1870">3</tspan><tspan x="2062">5</tspan><tspan x="2254"> </tspan><tspan x="2698"> </tspan></text>
-  <text x="2794" y="368" font-family="Times New Roman" font-size="384" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="2794">Г</tspan></text>
-  <text x="54" y="608" font-family="Times New Roman" font-size="384" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="54">Д</tspan><tspan x="492"> </tspan><tspan x="588">=</tspan><tspan x="804"> </tspan></text>
-  <text x="986" y="906" font-family="Times New Roman" font-size="384" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="986">3</tspan><tspan x="1178">5</tspan><tspan x="1370"> </tspan><tspan x="1814"> </tspan></text>
-  <text x="1910" y="906" font-family="Times New Roman" font-size="384" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="1910">Г</tspan><tspan x="2308"> </tspan><tspan x="2404">+</tspan><tspan x="2620"> </tspan><tspan x="2716">4</tspan><tspan x="2908">2</tspan><tspan x="3100"> </tspan><tspan x="3544"> </tspan><tspan x="3640">К</tspan></text>
-  <text x="2421" y="368" font-family="Symbol, Cambria Math, STIX Two Math, DejaVu Sans, serif" font-size="384" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="2421">×</tspan></text>
-  <text x="1537" y="906" font-family="Symbol, Cambria Math, STIX Two Math, DejaVu Sans, serif" font-size="384" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="1537">×</tspan><tspan x="3267">×</tspan></text>
+<svg xmlns="http://www.w3.org/2000/svg" width="4.91684mm" height="5.089922mm" viewBox="0 0 446 461.7">
+  <g transform="translate(12.8 -76.8)">
+  <text x="300" y="483" font-family="Times New Roman" font-size="222" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="300">о</tspan></text>
+  <text x="64" y="384" font-family="Times New Roman" font-size="384" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="64">Г</tspan></text>
   </g>
 </svg>
