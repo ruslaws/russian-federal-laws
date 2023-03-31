@@ -1,5 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="2.822222mm" height="3.704167mm" viewBox="0 0 256 336">
-  <g transform="translate(-5 -64)">
-  <text x="69" y="320" font-family="Arial" font-size="320" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="69">€</tspan></text>
+<svg xmlns="http://www.w3.org/2000/svg" width="25.909323mm" height="10.376076mm" viewBox="0 0 2350.2 941.2">
+  <g transform="translate(17.8 -60.8)">
+  <line x1="1477" y1="512" x2="2051" y2="512" stroke="#000000" stroke-width="1"/>
+  <text x="1668" y="368" font-family="Times New Roman" font-size="384" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="1668">k</tspan></text>
+  <text x="59" y="608" font-family="Times New Roman" font-size="384" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="59">A</tspan><tspan x="337"> </tspan><tspan x="433">=</tspan><tspan x="649"> </tspan><tspan x="745">B</tspan><tspan x="999"> </tspan><tspan x="1095">×</tspan><tspan x="1311"> </tspan><tspan x="2102">,</tspan></text>
+  <text x="1464" y="906" font-family="Times New Roman" font-size="384" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="1464">1</tspan><tspan x="1656">0</tspan><tspan x="1848">0</tspan></text>
   </g>
 </svg>
