@@ -1,9 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="21.102726mm" height="10.420174mm" viewBox="0 0 1914.2 945.2">
-  <g transform="translate(24.8 -58.8)">
-  <line x1="1269" y1="512" x2="1605" y2="512" stroke="#000000" stroke-width="1"/>
-  <text x="319" y="707" font-family="Times New Roman" font-size="222" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="319">И</tspan><tspan x="478">В</tspan><tspan x="623">З</tspan></text>
-  <text x="1305" y="366" font-family="Times New Roman" font-size="384" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="1305">N</tspan></text>
-  <text x="52" y="608" font-family="Times New Roman" font-size="384" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="52">C</tspan><tspan x="789"> </tspan><tspan x="885">=</tspan><tspan x="1101"> </tspan><tspan x="1659">,</tspan></text>
-  <text x="1299" y="908" font-family="Times New Roman" font-size="384" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="1299">V</tspan></text>
+<svg xmlns="http://www.w3.org/2000/svg" width="31.884497mm" height="10.376076mm" viewBox="0 0 2892.2 941.2">
+  <g transform="translate(26.8 -60.8)">
+  <line x1="720" y1="512" x2="1116" y2="512" stroke="#000000" stroke-width="1"/>
+  <line x1="2080" y1="512" x2="2584" y2="512" stroke="#000000" stroke-width="1"/>
+  <text x="736" y="368" font-family="Times New Roman" font-size="384" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="736">d</tspan><tspan x="928">*</tspan><tspan x="2396">*</tspan></text>
+  <text x="50" y="608" font-family="Times New Roman" font-size="384" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="50">d</tspan><tspan x="242"> </tspan><tspan x="338">=</tspan><tspan x="554"> </tspan><tspan x="1167">,</tspan><tspan x="1314"> </tspan><tspan x="1410">p</tspan><tspan x="1602"> </tspan><tspan x="1698">=</tspan><tspan x="1914"> </tspan><tspan x="2635">,</tspan></text>
+  <text x="786" y="906" font-family="Times New Roman" font-size="384" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="786">D</tspan></text>
+  <text x="2148" y="368" font-family="Times New Roman" font-size="384" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve"><tspan x="2148">p</tspan></text>
+  <text x="2220" y="906" font-family="Times New Roman" font-size="384" font-weight="400" font-style="italic" fill="#000000" xml:space="preserve"><tspan x="2220">P</tspan></text>
   </g>
 </svg>
