@@ -1,13 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="81.482847mm" height="10.420174mm" viewBox="0 0 7391.2 945.2">
-  <g transform="translate(18.8 -58.8)">
-  <line x1="4467" y1="512" x2="5841" y2="512" stroke="#000000" stroke-width="1"/>
-  <text x="337" y="707" font-family="Times New Roman" font-size="222" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="337">И</tspan><tspan x="496">Н</tspan><tspan x="655">В</tspan><tspan x="1459">Н</tspan><tspan x="1618">С</tspan><tspan x="3427">Р</tspan><tspan x="3551">Е</tspan><tspan x="3686">Г</tspan><tspan x="6603">Ф</tspan><tspan x="6779">И</tspan><tspan x="6938">Н</tspan></text>
-  <text x="4485" y="366" font-family="Times New Roman" font-size="384" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="4485">7</tspan><tspan x="4677">0</tspan><tspan x="4869">0</tspan><tspan x="5061">0</tspan><tspan x="5253">0</tspan><tspan x="5445">0</tspan><tspan x="5637">0</tspan></text>
-  <text x="58" y="608" font-family="Times New Roman" font-size="384" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="58">К</tspan><tspan x="850">=</tspan><tspan x="1066"> </tspan><tspan x="1162">А</tspan><tspan x="1822"> </tspan></text>
-  <text x="1918" y="608" font-family="Times New Roman" font-size="384" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="1918">×</tspan><tspan x="2134"> </tspan><tspan x="2230">(</tspan><tspan x="2356">1</tspan><tspan x="2548">,</tspan><tspan x="2644">3</tspan><tspan x="2836"> </tspan><tspan x="2932">-</tspan><tspan x="3052"> </tspan></text>
-  <text x="3148" y="608" font-family="Times New Roman" font-size="384" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="3148">К</tspan><tspan x="3861">)</tspan><tspan x="3987"> </tspan></text>
-  <text x="4083" y="608" font-family="Times New Roman" font-size="384" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="4083">×</tspan><tspan x="4299"> </tspan><tspan x="5913"> </tspan><tspan x="6009">×</tspan><tspan x="6225"> </tspan></text>
-  <text x="6321" y="608" font-family="Times New Roman" font-size="384" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="6321">Д</tspan><tspan x="7142">,</tspan></text>
-  <text x="4947" y="908" font-family="Times New Roman" font-size="384" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="4947">1</tspan><tspan x="5139">2</tspan></text>
+<svg xmlns="http://www.w3.org/2000/svg" width="35.224861mm" height="14.448455mm" viewBox="0 0 3195.2 1310.6">
+  <g transform="translate(12.8 -78.4)">
+  <line x1="1104" y1="704" x2="2901" y2="704" stroke="#000000" stroke-width="1"/>
+  <text x="1564" y="256" font-family="Times New Roman" font-size="222" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="1564">n</tspan></text>
+  <text x="2252" y="599" font-family="Times New Roman" font-size="222" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="2252">i</tspan></text>
+  <text x="1558" y="662" font-family="Times New Roman" font-size="222" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="1558">i</tspan><tspan x="1619"> </tspan><tspan x="1674">=</tspan><tspan x="1798"> </tspan><tspan x="1853">3</tspan></text>
+  <text x="339" y="899" font-family="Times New Roman" font-size="222" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="339">ц</tspan><tspan x="458">б</tspan></text>
+  <text x="1831" y="913" font-family="Times New Roman" font-size="222" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="1831">n</tspan></text>
+  <text x="2519" y="1256" font-family="Times New Roman" font-size="222" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="2519">i</tspan></text>
+  <text x="1825" y="1319" font-family="Times New Roman" font-size="222" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="1825">i</tspan><tspan x="1886"> </tspan><tspan x="1941">=</tspan><tspan x="2065"> </tspan><tspan x="2120">3</tspan></text>
+  <text x="2009" y="500" font-family="Times New Roman" font-size="384" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="2009">V</tspan><tspan x="2367"> </tspan><tspan x="2463">×</tspan><tspan x="2679"> </tspan><tspan x="2775">i</tspan></text>
+  <text x="64" y="800" font-family="Times New Roman" font-size="384" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="64">К</tspan><tspan x="626"> </tspan><tspan x="722">=</tspan><tspan x="938"> </tspan><tspan x="2952">,</tspan></text>
+  <text x="2276" y="1157" font-family="Times New Roman" font-size="384" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="2276">V</tspan></text>
+  <text x="1127" y="588" font-family="Symbol, Cambria Math, STIX Two Math, DejaVu Sans, serif" font-size="576" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="1127">∑</tspan></text>
+  <text x="1394" y="1245" font-family="Symbol, Cambria Math, STIX Two Math, DejaVu Sans, serif" font-size="576" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="1394">∑</tspan></text>
   </g>
 </svg>
