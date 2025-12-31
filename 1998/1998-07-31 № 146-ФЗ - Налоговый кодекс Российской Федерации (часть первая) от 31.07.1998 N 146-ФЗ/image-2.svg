@@ -1,6 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="9.833681mm" height="5.089922mm" viewBox="0 0 892 461.7">
-  <g transform="translate(24.8 -76.8)">
-  <text x="499" y="483" font-family="Times New Roman" font-size="222" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="499">э</tspan><tspan x="592">ф</tspan><tspan x="734">ф</tspan></text>
-  <text x="52" y="384" font-family="Times New Roman" font-size="384" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="52">С</tspan><tspan x="310">т</tspan></text>
+<svg xmlns="http://www.w3.org/2000/svg" width="72.14526mm" height="10.420174mm" viewBox="0 0 6544.2 945.2">
+  <g transform="translate(24.8 -58.8)">
+  <line x1="1807" y1="512" x2="5233" y2="512" stroke="#000000" stroke-width="1"/>
+  <text x="496" y="707" font-family="Times New Roman" font-size="222" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="496">с</tspan><tspan x="593">р</tspan><tspan x="704">в</tspan><tspan x="808">з</tspan><tspan x="894">в</tspan><tspan x="998">е</tspan><tspan x="1095">ш</tspan></text>
+  <text x="1825" y="366" font-family="Times New Roman" font-size="384" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="1825">С</tspan><tspan x="2083">т</tspan><tspan x="2251">1</tspan><tspan x="2443"> </tspan></text>
+  <text x="2539" y="366" font-family="Times New Roman" font-size="384" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="2539">×</tspan><tspan x="2755"> </tspan></text>
+  <text x="2851" y="366" font-family="Times New Roman" font-size="384" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="2851">П</tspan><tspan x="3127">1</tspan><tspan x="3319"> </tspan><tspan x="3415">+</tspan><tspan x="3631"> </tspan><tspan x="3727">С</tspan><tspan x="3985">т</tspan><tspan x="4153">2</tspan><tspan x="4345"> </tspan></text>
+  <text x="4441" y="366" font-family="Times New Roman" font-size="384" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="4441">×</tspan><tspan x="4657"> </tspan></text>
+  <text x="4753" y="366" font-family="Times New Roman" font-size="384" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="4753">П</tspan><tspan x="5029">2</tspan></text>
+  <text x="52" y="608" font-family="Times New Roman" font-size="384" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="52">С</tspan><tspan x="310">т</tspan><tspan x="1327"> </tspan><tspan x="1423">=</tspan><tspan x="1639"> </tspan><tspan x="5305"> </tspan></text>
+  <text x="5401" y="608" font-family="Times New Roman" font-size="384" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="5401">×</tspan><tspan x="5617"> </tspan><tspan x="5713">1</tspan><tspan x="5905">0</tspan><tspan x="6097">0</tspan><tspan x="6289">%</tspan></text>
+  <text x="2854" y="908" font-family="Times New Roman" font-size="384" font-weight="400" fill="#000000" xml:space="preserve"><tspan x="2854">П</tspan><tspan x="3130">1</tspan><tspan x="3322"> </tspan><tspan x="3418">+</tspan><tspan x="3634"> </tspan><tspan x="3730">П</tspan><tspan x="4006">2</tspan></text>
   </g>
 </svg>
