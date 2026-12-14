@@ -1,6 +1,6 @@
 # Russian Federal Laws
 
-[English](README.md) · [Русский](README.ru.md) · [日本語](README.ja.md)
+[English](README.md) · [Русский](README.ru.md)
 
 This repository **preserves the history of each law**.
 
@@ -67,7 +67,6 @@ in-force revision of every document.
 legal-git/
 ├── README.md                  # this file (English)
 ├── README.ru.md               # Russian version of this file
-├── README.ja.md               # Japanese version of this file
 ├── 1978/                      # one file — the earliest document
 ├── 1988/ … 2025/
 └── 2026/                      # last year, up to the latest date in the data
